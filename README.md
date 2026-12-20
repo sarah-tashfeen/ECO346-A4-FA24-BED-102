@@ -39,7 +39,7 @@ No. It means none of the 37 sampled households reported it. With only 37 househo
 ## Question 5: Critique and redesign
 
 Three weaknesses of my Fisher-Jenks map:
-(1) Classification: class 1 holds 71 of 126 districts including all 43 zeros. (2) Sample sizes: 7 districts have under 50 households but look as certain as the rest. (3) The grey unsurveyed areas and big districts that dominate the map. Say which is most serious (sample size) and why.
+(1) Classification: class 1 holds 71 of 126 districts including all 43 zeros. (2) Sample sizes: 7 districts have under 50 households but look as certain as the rest. (3) The grey unsurveyed areas and big districts that dominate the map.
 
 Redesign: figures/fig_q5_funnel.svg (a funnel plot of share against number of households)
 
